@@ -1,0 +1,12 @@
+{
+  "tokenSetOrder": [
+    "core/colors",
+    "core/typography",
+    "core/shadows",
+    "core/radii",
+    "core/spacing",
+    "core/breakpoints",
+    "semantic/dark",
+    "semantic/light"
+  ]
+}

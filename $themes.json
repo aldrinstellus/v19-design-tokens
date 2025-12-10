@@ -1,0 +1,24 @@
+{
+  "dark": {
+    "selectedTokenSets": {
+      "core/colors": "enabled",
+      "core/typography": "enabled",
+      "core/shadows": "enabled",
+      "core/radii": "enabled",
+      "core/spacing": "enabled",
+      "core/breakpoints": "enabled",
+      "semantic/dark": "enabled"
+    }
+  },
+  "light": {
+    "selectedTokenSets": {
+      "core/colors": "enabled",
+      "core/typography": "enabled",
+      "core/shadows": "enabled",
+      "core/radii": "enabled",
+      "core/spacing": "enabled",
+      "core/breakpoints": "enabled",
+      "semantic/light": "enabled"
+    }
+  }
+}
