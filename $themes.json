@@ -1,24 +1,20 @@
-{
-  "dark": {
+[
+  {
+    "id": "dark",
+    "name": "Dark",
     "selectedTokenSets": {
-      "core/colors": "enabled",
-      "core/typography": "enabled",
-      "core/shadows": "enabled",
-      "core/radii": "enabled",
-      "core/spacing": "enabled",
-      "core/breakpoints": "enabled",
-      "semantic/dark": "enabled"
-    }
+      "core": "enabled",
+      "dark": "enabled"
+    },
+    "$figmaStyleReferences": {}
   },
-  "light": {
+  {
+    "id": "light",
+    "name": "Light",
     "selectedTokenSets": {
-      "core/colors": "enabled",
-      "core/typography": "enabled",
-      "core/shadows": "enabled",
-      "core/radii": "enabled",
-      "core/spacing": "enabled",
-      "core/breakpoints": "enabled",
-      "semantic/light": "enabled"
-    }
+      "core": "enabled",
+      "light": "enabled"
+    },
+    "$figmaStyleReferences": {}
   }
-}
+]
